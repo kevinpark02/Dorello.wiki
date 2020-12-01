@@ -1,3 +1,5 @@
+trello_copy is a website where you make a list of todos for a project. These todos can be grouped by the user to show what todos need to be done to accomplish a significant milestone to the project. 
+
 # 1. Hosting on Heroku (12/07/2020, 1 day)
 
 # 2. New Account creation, login, and guest/demo login (12/08/2020, 2 days)
