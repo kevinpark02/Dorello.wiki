@@ -14,37 +14,37 @@
 * index on `session_token, unique true`
 
 ## `boards`
-| column name  | data type | details               |
-|--------------|-----------|-----------------------|
-| `id`         | integer   | not null, primary key |
-| `board_name` | string    | not null              |
-| `member_id`  | integer   | not null, indexed     |
-| `created_at` | datetime  | not null              |
-| `updated_at` | datetime  | not null              |
+| column name  | data type | details                        |
+|--------------|-----------|--------------------------------|
+| `id`         | integer   | not null, primary key          |
+| `board_name` | string    | not null                       |
+| `member_id`  | integer   | not null, indexed, foreign key |
+| `created_at` | datetime  | not null                       |
+| `updated_at` | datetime  | not null                       |
 * `member_id` references `users`
 * index on `member_id`
 
 ## `lists`
-| column name  | data type | details               |
-|--------------|-----------|-----------------------|
-| `id`         | integer   | not null, primary key |
-| `title`      | string    | not null              |
-| `board_id`   | integer   | not null, indexed     |
-| `created_at` | datetime  | not null              |
-| `updated_at` | datetime  | not null              |
+| column name  | data type | details                        |
+|--------------|-----------|--------------------------------|
+| `id`         | integer   | not null, primary key          |
+| `title`      | string    | not null                       |
+| `board_id`   | integer   | not null, indexed, foreign key |
+| `created_at` | datetime  | not null                       |
+| `updated_at` | datetime  | not null                       |
 * `board_id` references `boards`
 * index on `board_id`
 
 ## `cards`
-| column name   | data type | details               |
-|---------------|-----------|-----------------------|
-| `id`          | integer   | not null, primary key |
-| `card_title`  | string    | not null              |
-| `description` | text      |                       |
-| `due_date`    | date      |                       |
-| `list_id`     | integer   | not null, indexed     |
-| `created_at`  | datetime  | not null              |
-| `updated_at`  | datetime  | not null              |
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| `id`          | integer   | not null, primary key          |
+| `card_title`  | string    | not null                       |
+| `description` | text      |                                |
+| `due_date`    | date      |                                |
+| `list_id`     | integer   | not null, indexed, foreign key |
+| `created_at`  | datetime  | not null                       |
+| `updated_at`  | datetime  | not null                       |
 * `list_id` references `lists`
 * index on `list_id`
 
