@@ -30,10 +30,13 @@
 | `id`         | integer   | not null, primary key          |
 | `title`      | string    | not null                       |
 | `board_id`   | integer   | not null, indexed, foreign key |
+| `creator_id` | integer.  | not null, indexed, foreign key |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
 * `board_id` references `boards`
+* `creator_id` references `users`
 * index on `board_id`
+* index on `creator_id`
 
 ## `cards`
 | column name   | data type | details                        |
@@ -43,10 +46,13 @@
 | `description` | text      |                                |
 | `due_date`    | date      |                                |
 | `list_id`     | integer   | not null, indexed, foreign key |
+| `creator_id`  | integer   | not null, indexed, foreign key |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 * `list_id` references `lists`
+* `creator_id` references `users`
 * index on `list_id`
+* index on `creator_id`
 
 ## `comments`
 | column name  | data type | details                        |
@@ -54,10 +60,10 @@
 | `id`         | integer   | not null, primary key          |
 | `body`       | text      | not null                       |
 | `card_id`    | integer   | not null, indexed, foreign key |
-| `author_id`  | integer   | not null, indexed, foreign key |
+| `creator_id` | integer   | not null, indexed, foreign key |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
 * index on `card_id`
 * index on `author_id`
 * `card_id` references cards
-* `author_id` references users
+* `creator_id` references users
