@@ -7,7 +7,7 @@
 * `/feed`
   * `BoardIndex`
     * `BoardIndexItem`
-* `/board`
+* `/board/:id`
   * `ListIndex`
     * `ListIndexItem`
       * `CardIndex`
