@@ -3,7 +3,7 @@
 * `/login`
   * `SessionForm`
 * `/signup`
-  * `SessionForm`
+  * `SignupForm`
 * `/feed`
   * `BoardIndex`
     * `BoardIndexItem`
