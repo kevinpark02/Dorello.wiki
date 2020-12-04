@@ -14,7 +14,7 @@ dorello is a website where you make a list of todos for a project. These todos c
 * When first made, have the "To Do", "Doing", and "Done" lists pre-made
 * Limit the users to 10 boards max
  
-# 4. Lists & Cards (12/11/2020, 2 days)
+# 4. Lists & Cards (12/11/2020, 2 days) - main CRUD feature (creation, reading, updating, deleting)
 * Logged in users can create a list upon clicking "Add another list" (CREATION)
 * Logged in users can add a card in the corresponding list upon clicking "Add a card" (CREATION)
 * Logged in users can read an individual card by clicking on it (READING)
