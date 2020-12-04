@@ -3,7 +3,6 @@
 * `GET/` `StaticPagesController#root`
 ## API Endpoints
 ### `users`
-* `GET /api/users` - returns the user information of boards, lists, and cards
 * `POST /api/users` - sign up
 
 ### `session`
@@ -19,7 +18,6 @@
 
 ### `list`
 * `GET /api/boards/:board_id/lists` - shows all lists in a board
-* `GET /api/boards/:board_id/lists/:id` - returns a list in a board
 * `POST /api/boards/:board_id/lists` - creates a list in the board
 * `PATCH /api/lists/:id` - edit a list information
 * `DELETE /api/lists/:id` - removes a list 
