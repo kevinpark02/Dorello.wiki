@@ -43,7 +43,7 @@
 |---------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          |
 | `card_title`  | string    | not null                       |
-| `description` | text      |                                |
+| `description` | text      | not null                       |
 | `due_date`    | date      | not null                       |
 | `list_id`     | integer   | not null, indexed, foreign key |
 | `creator_id`  | integer   | not null, indexed, foreign key |
