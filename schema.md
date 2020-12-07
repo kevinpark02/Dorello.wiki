@@ -18,7 +18,7 @@
 |--------------|-----------|--------------------------------|
 | `id`         | integer   | not null, primary key          |
 | `board_name` | string    | not null                       |
-| `member_id`  | integer   | not null, indexed, foreign key |
+| `author_id`  | integer   | not null, indexed, foreign key |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
 * `member_id` references `users`
