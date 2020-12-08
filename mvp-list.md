@@ -2,14 +2,14 @@ dorello is a website where you make a list of todos for a project. These todos c
 
 # 1. Hosting on Heroku (12/07/2020, 1 day)
 
-# 2. New Account creation, login, and guest/demo login (12/08/2020, 2 days) - main CRUD feature (creation, reading, updating, deleting)
+# 2. New Account creation, login, and guest/demo login (12/08/2020, 2 days) 
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
 * Users can use the following features in the demo
 * Demo users CAN do the following: Making lists, cards, and setting due dates
 * Demo users CANNOT do the following: Making a board, sharing the demo board
 
-# 3. Boards (12/10/2020, 1 day)
+# 3. Boards (12/10/2020, 1 day) - main CRUD feature (creation, reading, updating, deleting)
 * Logged in users can create boards
 * When first made, have the "To Do", "Doing", and "Done" lists pre-made
 * Limit the users to 10 boards max
