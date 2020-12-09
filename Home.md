@@ -2,7 +2,7 @@ Welcome to the dorello wiki!
 
 # Dorello Design Documents
 
-[Dorello Live]()
+[Dorello Live](https://dorellokp.herokuapp.com/#/)
 * [MVP list](https://github.com/kevinpark02/trello_copy/wiki/mvp-list)
 * [Schema](https://github.com/kevinpark02/trello_copy/wiki/schema)
 * [Sample State](https://github.com/kevinpark02/trello_copy/wiki/sample-state)
