@@ -17,7 +17,6 @@
 * `DELETE /api/boards/:id` - removes a board
 
 ### `list`
-* `GET /api/lists` - shows all lists in the board
 * `POST /api/lists/` - creates a list in the board
 * `PATCH /api/lists/:id` - edit a list information
 * `DELETE /api/lists/:id` - removes a list 
