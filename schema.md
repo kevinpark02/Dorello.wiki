@@ -41,7 +41,7 @@
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          |
-| `card_title`  | string    | not null                       |
+| `name`        | string    | not null                       |
 | `description` | text      | not null                       |
 | `due_date`    | date      | not null                       |
 | `list_id`     | integer   | not null, indexed, foreign key |
